@@ -1,0 +1,7 @@
+﻿# Ignore everything in this folder by default
+*
+
+# Allow only these specific files
+!.gitignore
+!README.md
+!pinball_flash_neon.py
